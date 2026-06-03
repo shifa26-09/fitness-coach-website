@@ -24,7 +24,7 @@ This project demonstrates how fitness coaches can attract new clients and presen
 
 ## Live Demo
 
-
+fitness-coach-web23.netlify.app
 
 ## Author
 Shifa Fatima 
