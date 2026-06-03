@@ -28,5 +28,6 @@ This project demonstrates how fitness coaches can attract new clients and presen
 
 ## Author
 Shifa Fatima 
+
 Web Designer & Front-End Developer
   
